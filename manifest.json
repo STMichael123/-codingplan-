@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "GLM Coding Plan Auto Buyer",
+  "description": "自动识别并点击 GLM Coding 页面中的目标套餐与订阅按钮。",
+  "version": "0.1.0",
+  "permissions": [
+    "storage",
+    "tabs"
+  ],
+  "host_permissions": [
+    "https://bigmodel.cn/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "GLM Coding Auto Buyer"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://bigmodel.cn/glm-coding*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "content.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

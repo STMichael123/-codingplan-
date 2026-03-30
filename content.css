@@ -1,0 +1,142 @@
+.glm-auto-buyer-status {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 2147483647;
+  width: 360px;
+  max-width: calc(100vw - 24px);
+  padding: 14px;
+  border-radius: 16px;
+  background: rgba(18, 24, 38, 0.92);
+  color: #f5f7fb;
+  font: 13px/1.5 "Segoe UI", "PingFang SC", sans-serif;
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.28);
+  backdrop-filter: blur(10px);
+}
+
+.glm-auto-buyer-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.glm-auto-buyer-header strong {
+  display: block;
+  font-size: 14px;
+}
+
+.glm-auto-buyer-header span {
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  font-size: 12px;
+}
+
+.glm-auto-buyer-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.glm-auto-buyer-grid div,
+.glm-auto-buyer-detail,
+.glm-auto-buyer-log {
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.glm-auto-buyer-grid div {
+  padding: 8px 10px;
+}
+
+.glm-auto-buyer-grid span,
+.glm-auto-buyer-detail span,
+.glm-auto-buyer-log span {
+  display: block;
+  margin-bottom: 4px;
+  color: rgba(245, 247, 251, 0.72);
+  font-size: 12px;
+}
+
+.glm-auto-buyer-grid b {
+  display: block;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.glm-auto-buyer-detail {
+  margin-bottom: 10px;
+  padding: 8px 10px;
+}
+
+.glm-auto-buyer-detail p {
+  margin: 0;
+}
+
+.glm-auto-buyer-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.glm-auto-buyer-stats span {
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  font-size: 12px;
+}
+
+.glm-auto-buyer-log {
+  padding: 8px 10px;
+}
+
+.glm-auto-buyer-log ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.glm-auto-buyer-log li {
+  display: grid;
+  grid-template-columns: 66px minmax(0, 1fr);
+  gap: 8px;
+  padding: 4px 0;
+  font-size: 12px;
+}
+
+.glm-auto-buyer-log li + li {
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.glm-auto-buyer-log li span {
+  margin: 0;
+}
+
+@media (max-width: 640px) {
+  .glm-auto-buyer-status {
+    right: 12px;
+    bottom: 12px;
+    width: calc(100vw - 24px);
+  }
+}
+
+.glm-auto-buyer-status[data-state="idle"] {
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.glm-auto-buyer-status[data-state="running"] {
+  border: 1px solid rgba(73, 192, 120, 0.45);
+}
+
+.glm-auto-buyer-status[data-state="success"] {
+  border: 1px solid rgba(77, 163, 255, 0.55);
+}
+
+.glm-auto-buyer-status[data-state="error"] {
+  border: 1px solid rgba(255, 110, 110, 0.55);
+}

@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GLM Coding Auto Buyer</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="popup">
+      <h1>GLM Coding Auto Buyer</h1>
+      <label>
+        <span>启用自动抢购</span>
+        <input id="enabled" type="checkbox">
+      </label>
+      <label>
+        <span>自动确认支付</span>
+        <input id="autoConfirm" type="checkbox">
+      </label>
+      <label>
+        <span>启用定时模式</span>
+        <input id="scheduleEnabled" type="checkbox">
+      </label>
+      <label>
+        <span>启用关键时段防刷新</span>
+        <input id="guardEnabled" type="checkbox">
+      </label>
+      <label>
+        <span>目标时间</span>
+        <input id="scheduledTime" type="time" step="1">
+      </label>
+      <label>
+        <span>保护开始提前秒数</span>
+        <input id="guardBeforeSeconds" type="number" min="0" step="1">
+      </label>
+      <label>
+        <span>保护结束延后秒数</span>
+        <input id="guardAfterSeconds" type="number" min="0" step="1">
+      </label>
+      <label>
+        <span>启用灰按钮无刷新唤醒</span>
+        <input id="softRefreshEnabled" type="checkbox">
+      </label>
+      <label>
+        <span>无刷新唤醒冷却（毫秒）</span>
+        <input id="softRefreshCooldownMs" type="number" min="800" step="100">
+      </label>
+      <label>
+        <span>启用到点前预热切换</span>
+        <input id="prewarmToggleEnabled" type="checkbox">
+      </label>
+      <label>
+        <span>预热切换提前秒数</span>
+        <input id="prewarmLeadSeconds" type="number" min="1" step="1">
+      </label>
+      <label>
+        <span>预热窗口（秒）</span>
+        <input id="warmupSeconds" type="number" min="0" step="1">
+      </label>
+      <label>
+        <span>冲刺扫描间隔（毫秒）</span>
+        <input id="burstIntervalMs" type="number" min="50" step="10">
+      </label>
+      <label>
+        <span>目标套餐档位</span>
+        <select id="targetTier">
+          <option value="lite">Lite</option>
+          <option value="pro">Pro</option>
+          <option value="max">Max</option>
+        </select>
+      </label>
+      <label>
+        <span>目标订阅周期</span>
+        <select id="targetCycle">
+          <option value="monthly">连续包月</option>
+          <option value="quarterly">连续包季</option>
+          <option value="yearly">连续包年</option>
+        </select>
+      </label>
+      <label>
+        <span>订阅按钮关键词</span>
+        <textarea id="subscribeTexts" rows="3"></textarea>
+      </label>
+      <label>
+        <span>确认按钮关键词</span>
+        <textarea id="confirmTexts" rows="3"></textarea>
+      </label>
+      <label>
+        <span>拥挤页提示关键词</span>
+        <textarea id="crowdedTexts" rows="2"></textarea>
+      </label>
+      <label>
+        <span>扫描间隔（毫秒）</span>
+        <input id="scanIntervalMs" type="number" min="300" step="100">
+      </label>
+      <p class="tip">建议你 9:58 前登录并打开页面，整个 10 点前后不要手动刷新。</p>
+      <button id="saveButton" type="button">保存配置</button>
+      <p id="statusText" class="status"></p>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>

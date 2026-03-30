@@ -1,0 +1,76 @@
+:root {
+  color-scheme: light;
+  --bg: #f4efe6;
+  --panel: #fffaf2;
+  --text: #18202a;
+  --accent: #b5532f;
+  --accent-strong: #8f3b1f;
+  --border: #e6d7c3;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at top, #fff7e9, var(--bg) 54%);
+  color: var(--text);
+  font: 14px/1.45 "Segoe UI", "PingFang SC", sans-serif;
+}
+
+.popup {
+  width: 320px;
+  padding: 18px;
+}
+
+h1 {
+  margin: 0 0 14px;
+  font-size: 18px;
+}
+
+label {
+  display: block;
+  margin-bottom: 12px;
+}
+
+label span {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+input,
+select,
+textarea,
+button {
+  box-sizing: border-box;
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 10px 12px;
+  background: var(--panel);
+  color: var(--text);
+  font: inherit;
+}
+
+input[type="checkbox"] {
+  width: auto;
+  transform: scale(1.15);
+}
+
+button {
+  border: 0;
+  background: linear-gradient(135deg, var(--accent), var(--accent-strong));
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.status {
+  min-height: 20px;
+  margin: 10px 0 0;
+  color: var(--accent-strong);
+}
+
+.tip {
+  margin: 6px 0 12px;
+  color: #6f5a46;
+  font-size: 12px;
+}
